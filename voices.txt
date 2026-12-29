@@ -1,0 +1,4 @@
+Name: Tara
+ID: com.apple.voice.Tara
+Gender: VoiceGenderFemale
+Languages: ['en_IN']
