@@ -2,3 +2,4 @@ SpeechRecognition
 pyaudio
 setuptools
 pyttsx3
+pocketsphinx
